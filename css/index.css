@@ -855,7 +855,13 @@ body.light-mode .footer {
 
   .hero-section {
     min-height: auto;
-    padding: 80px 5%;
+    padding: 0 5% 40px;
+  }
+  .hero-content{
+    gap: 30px;
+  }
+  .image-placeholder{
+    margin-top: 0;
   }
 
   .hero-name {
@@ -889,6 +895,10 @@ body.light-mode .footer {
     right: 20px;
     width: 45px;
     height: 45px;
+  }
+
+  .scroll-indicator {
+    display: none !important;
   }
 }
 
